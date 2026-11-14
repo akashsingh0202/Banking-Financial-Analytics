@@ -1,0 +1,36 @@
+BranchID,BranchName,City,State,Region,BranchType,OpenedDate
+B001,Delhi Branch 01,Delhi,Delhi,North,Semi-Urban,1996-09-21
+B002,Kochi Branch 02,Kochi,Kerala,South,Urban,2016-01-26
+B003,Surat Branch 03,Surat,Gujarat,West,Urban,2012-12-13
+B004,Jaipur Branch 04,Jaipur,Rajasthan,North,Urban,2007-09-25
+B005,Jaipur Branch 05,Jaipur,Rajasthan,North,Semi-Urban,2014-01-15
+B006,Ranchi Branch 06,Ranchi,Jharkhand,Central/East,Semi-Urban,2002-06-25
+B007,Delhi Branch 07,Delhi,Delhi,North,Urban,2016-01-30
+B008,Surat Branch 08,Surat,Gujarat,West,Metro,2010-01-01
+B009,Chennai Branch 09,Chennai,Tamil Nadu,South,Urban,2007-05-23
+B010,Delhi Branch 10,Delhi,Delhi,North,Metro,2008-08-26
+B011,Bhopal Branch 11,Bhopal,Madhya Pradesh,Central/East,Metro,2010-05-10
+B012,Chandigarh Branch 12,Chandigarh,Chandigarh,North,Urban,1996-01-03
+B013,Coimbatore Branch 13,Coimbatore,Tamil Nadu,South,Urban,1998-10-10
+B014,Kochi Branch 14,Kochi,Kerala,South,Semi-Urban,2001-08-17
+B015,Coimbatore Branch 15,Coimbatore,Tamil Nadu,South,Metro,1998-02-03
+B016,Kochi Branch 16,Kochi,Kerala,South,Urban,2006-11-14
+B017,Bhopal Branch 17,Bhopal,Madhya Pradesh,Central/East,Urban,2013-01-17
+B018,Bengaluru Branch 18,Bengaluru,Karnataka,South,Metro,2012-09-01
+B019,Patna Branch 19,Patna,Bihar,North,Metro,2007-09-20
+B020,Lucknow Branch 20,Lucknow,Uttar Pradesh,North,Urban,2018-02-01
+B021,Bhopal Branch 21,Bhopal,Madhya Pradesh,Central/East,Metro,2010-04-06
+B022,Ahmedabad Branch 22,Ahmedabad,Gujarat,West,Urban,1997-02-20
+B023,Hyderabad Branch 23,Hyderabad,Telangana,South,Urban,2015-08-28
+B024,Raipur Branch 24,Raipur,Chhattisgarh,Central/East,Semi-Urban,2010-07-07
+B025,Kochi Branch 25,Kochi,Kerala,South,Urban,2012-02-20
+B026,Nagpur Branch 26,Nagpur,Maharashtra,Central/East,Metro,2010-04-07
+B027,Jaipur Branch 27,Jaipur,Rajasthan,North,Semi-Urban,2009-12-12
+B028,Patna Branch 28,Patna,Bihar,North,Semi-Urban,1997-06-12
+B029,Bhopal Branch 29,Bhopal,Madhya Pradesh,Central/East,Urban,2010-02-05
+B030,Jaipur Branch 30,Jaipur,Rajasthan,North,Metro,2016-06-18
+B031,Lucknow Branch 31,Lucknow,Uttar Pradesh,North,Urban,2003-03-17
+B032,Chennai Branch 32,Chennai,Tamil Nadu,South,Metro,2011-04-12
+B033,Delhi Branch 33,Delhi,Delhi,North,Metro,1995-10-31
+B034,Indore Branch 34,Indore,Madhya Pradesh,Central/East,Metro,2004-05-20
+B035,Ranchi Branch 35,Ranchi,Jharkhand,Central/East,Urban,2006-10-16
